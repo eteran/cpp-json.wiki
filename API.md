@@ -1,6 +1,6 @@
-# Functions
+# API
 
-# Parsing Interface
+## Parsing Interface
 
 The following functions take input strings or streams, parse the contents and return the result as a `json::value`. If a parsing error occurs, then a subclass of `json::exception` is thrown.
 
