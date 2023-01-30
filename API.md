@@ -2,15 +2,9 @@
 
 ## Parsing Interface
 
-The following functions take input strings or streams, parse the contents and return the result as a `json::value`. If a parsing error occurs, then a subclass of `json::exception` is thrown.
+The following function takes an input strings, parses the contents and returns the result as a `json::value`. If a parsing error occurs, then a subclass of `json::exception` is thrown.
 
-* `template <class In> json::value json::parse(In first, In last);`
-* `json::value json::parse(std::istream &is);`
-* `json::value json::parse(std::wistream &is);`
-* `json::value json::parse(std::istream &&is);`
-* `json::value json::parse(std::wistream &&is);`
-* `json::value json::parse(const std::string &s);`
-* `json::value json::parse(const std::wstring &s);`
+* `json::value json::parse(std::string_view s);`
 
 ## Type Testing
 
@@ -64,6 +58,6 @@ The following functions are used to convert any `json::value`, `json::array`, or
 * `std::string stringify(const object &o);`
 
 ### Printing Options
-* `ESCAPE_UNICODE`, when printing non-ascii codepoints, print them as unicode escapes instead of UTF-8 literals.
+* `EscapeUnicode`, when printing non-ascii codepoints, print them as unicode escapes instead of UTF-8 literals.
 
-* `PRETTY_PRINT`, output will be formatting suitable for humans to read.
+* `PrettyPrint`, output will be formatting suitable for humans to read.
